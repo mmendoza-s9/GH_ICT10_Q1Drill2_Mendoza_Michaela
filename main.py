@@ -17,7 +17,6 @@ def student_profile(e):
     This information was gathered through input fields and displayed using
     a multiline string in Python via Pyscript.
     '''
-output_div = document.getElementById('output')
-output_div.innerText = message
 
     display(message, target="output")
+
