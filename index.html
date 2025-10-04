@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- PY LINK -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <title>Drill2</title>
+</head>
+<body>
+    <form>
+        <h1>String Showcase: My Basic Info</h1>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your name">
+        <br><br>
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" placeholder="Enter your age">
+        <br><br>
+        <label for="school">School:</label><br>
+        <input type="text" id="school" placeholder="Enter your school">
+        <br><br>
+        <input type="button" py-click="student_profile" value="Generate Message"><br><br>
+    </form>
+    <br>
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
